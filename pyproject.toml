@@ -1,0 +1,22 @@
+[project]
+name = "transcribe-cli"
+version = "0.1.0"
+description = "CLI tool for transcribing audio using Google Cloud Speech-to-Text v2 (Chirp)"
+authors = [{name = "Orlando Bruno"}]
+requires-python = ">=3.11"
+dependencies = [
+    "google-cloud-speech>=2.35.0",
+    "click>=8.1.0",
+    "rich>=13.0.0",
+    "mutagen>=1.47.0",
+]
+
+[project.scripts]
+transcribe = "transcribe_cli.main:cli"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[dependency-groups]
+dev = []
